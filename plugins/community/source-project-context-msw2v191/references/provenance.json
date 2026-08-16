@@ -1,0 +1,19 @@
+{
+  "candidateId": "c0fe23c3-9b54-40b7-9014-204af69599de",
+  "projectId": "249c019b-09f9-4573-b60c-b286c2badcab",
+  "runId": "6b801f6e-1d42-4cdb-90d3-9ab781871994",
+  "conversationId": "ca0ff5aa-4643-4ed6-a7ea-9010580d5023",
+  "provenance": {
+    "summary": "Detected from context/source-context.md after a successful run.",
+    "detectedAt": 1786900750922
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 1382,
+      "copied": true
+    }
+  ]
+}
